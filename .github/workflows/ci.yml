@@ -39,7 +39,7 @@ jobs:
       - run: pipx install "reuse[charset-normalizer]==6.2.0"
       # `just docs` builds the documentation site with mdbook and
       # mdbook-mermaid, which the devenv has locally
-      - uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: mdbook@0.5.4,mdbook-mermaid@0.17.1
       # tests that need vsock namespaces, Landlock network rules, KVM or the

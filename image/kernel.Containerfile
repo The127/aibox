@@ -9,8 +9,8 @@
 FROM debian:sid AS source
 
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-      build-essential bc bison flex libelf-dev libssl-dev cpio xz-utils linux-source-7.2
-RUN mkdir /src && tar -xf /usr/src/linux-source-7.2.tar.xz -C /src && mv /src/linux-source-7.2 /src/linux
+      build-essential bc bison flex libelf-dev libssl-dev cpio xz-utils linux-source-7.3
+RUN mkdir /src && tar -xf /usr/src/linux-source-7.3.tar.xz -C /src && mv /src/linux-source-7.3 /src/linux
 COPY check-kernel-config /src/
 
 FROM source AS kernel
@@ -23,7 +23,7 @@ RUN cd /src/linux && \
     scripts/kconfig/merge_config.sh -m /src/vz-arm64.config /src/kernel-arm64.config && make olddefconfig
 RUN sh /src/check-kernel-config /src/linux/.config /src/kernel-arm64.config
 # Virtualization.framework boots the uncompressed Image of arm64
-RUN cd /src/linux && make -j"$(nproc)" KBUILD_BUILD_VERSION="$(dpkg-query -W -f '${Version}' linux-source-7.2)" Image
+RUN cd /src/linux && make -j"$(nproc)" KBUILD_BUILD_VERSION="$(dpkg-query -W -f '${Version}' linux-source-7.3)" Image
 
 FROM scratch AS out
 

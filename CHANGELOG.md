@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.3.1](https://github.com/The127/aibox/compare/v2.3.0...v2.3.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* build the images with miso v1.1.0 ([#264](https://github.com/The127/aibox/issues/264)) ([0511701](https://github.com/The127/aibox/commit/0511701889d0d92dcbde0025577b09f8c69fe13d))
+* build the VM kernels from linux-source-7.3 ([#263](https://github.com/The127/aibox/issues/263)) ([8f5b6b7](https://github.com/The127/aibox/commit/8f5b6b7f9123e50041163a2e1711aa50c088793a))
+* update Go to 1.27.4 for GO-2026-6859 ([#237](https://github.com/The127/aibox/issues/237)) ([70882ed](https://github.com/The127/aibox/commit/70882edb42e84d62172e75a9451f3812d1324523))
+* update Go to 1.27.5 and golang.org/x/net to v0.64.0 ([#265](https://github.com/The127/aibox/issues/265)) ([ea85035](https://github.com/The127/aibox/commit/ea850353c10df49dc7848eed84eba3c635e5e495))
+
 ## [2.3.0](https://github.com/The127/aibox/compare/v2.2.0...v2.3.0) (2026-10-29)
 
 

@@ -30,7 +30,7 @@ require (
 	golang.org/x/crypto v0.60.0
 	golang.org/x/mod v0.43.0
 	golang.org/x/sys v0.51.0
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 )
 
 replace github.com/hugelgupf/p9 => github.com/The127/p9 v0.4.2-0.20261011132313-8a4bd80b7fa9

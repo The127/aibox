@@ -78,7 +78,7 @@ jobs:
         if: steps.kernel.outputs.cache-hit != 'true' || inputs.image
         env:
           GH_TOKEN: ${{ github.token }}
-          MISO_VERSION: v1.0.0
+          MISO_VERSION: v1.1.0
         run: |
           cd "$RUNNER_TEMP"
           gh release download "$MISO_VERSION" --repo The127/miso --pattern 'miso_*_linux_amd64.deb' --pattern 'checksums.txt*'
